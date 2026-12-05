@@ -23,8 +23,10 @@ quais presentes você pode oferecer para seu desejado personagem para aumentar s
 ```
   bash
   def personagem(nome):
-      return y = [
-                    -Presentes disponíveis,
-                    -Presentes indesejáveis,
-                    -Progresso estimado de aumento de corações
+      y = [
+            -Presentes disponíveis,
+            -Presentes indesejáveis,
+            -Progresso estimado de aumento de corações
+          ]
+      return y
 ```
